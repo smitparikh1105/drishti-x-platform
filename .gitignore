@@ -1,0 +1,20 @@
+# Security: Never upload environment variables
+.env
+.env.local
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Virtual Environment (Don't upload 1000s of library files)
+venv/
+env/
+.venv/
+
+# Local Model Cache (Don't upload 2GB model files)
+model_cache/
+runs/
+
+# IDE settings
+.vscode/
+.idea/

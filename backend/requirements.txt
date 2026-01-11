@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+azure-storage-blob
+azure-cosmos
+ultralytics
+opencv-python-headless
+numpy
